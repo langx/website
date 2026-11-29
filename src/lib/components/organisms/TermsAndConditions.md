@@ -1,6 +1,6 @@
 <section id="policy">
 
-	*Effective Date: 21, Oct 2026*
+	*Effective Date: 29, Nov 2026*
 
 	1. Acceptance of Terms
 
@@ -94,7 +94,7 @@
 
 		A suspension does not cancel a subscription. As with deletion above, cancel it with Apple, Google or our web payment provider, or it continues to renew.
 
-		You may appeal once per suspension, from the App or by writing to [hi@langx.io](mailto:hi@langx.io). A person reads every appeal. We do not tell the person who reported you what came of it, and we do not tell you who reported you.
+		You may appeal up to three times per suspension, from the App or by writing to [hi@langx.io](mailto:hi@langx.io). A person reads every appeal and answers it, and you can send the next appeal once the one before it has been answered. We do not tell the person who reported you what came of it, and we do not tell you who reported you.
 
 	9. Intellectual Property
 
