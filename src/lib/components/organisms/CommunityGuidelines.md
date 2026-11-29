@@ -85,8 +85,9 @@ that is the part that is immediate.
 
 When a review does end in a suspension, it is either for a stated period or
 permanent. The suspended account is shown which, with the end date when there
-is one and the reason it was reported for, and can appeal once from that
-screen; a person reads every appeal. While a suspension is in force the
+is one and the reason it was reported for, and can appeal from that screen up
+to three times; a person reads and answers every appeal, and the next one can
+be sent once the last has been answered. While a suspension is in force the
 account cannot use the app, and the profile is out of Discover, out of search
 and out of the shared link — though somebody who already has a conversation
 with them can still open the profile, marked as suspended. Some conduct does

@@ -1,6 +1,6 @@
 <section id="policy">
 
-	*Effective Date: 26, Oct 2026*
+	*Effective Date: 29, Nov 2026*
 
 	1. Introduction
 
@@ -215,7 +215,7 @@
 
 		Records of who viewed a profile are deleted automatically after 90 days, whether or not you delete your account. Copilot's answers are deleted automatically after 7 days, and are linked to no account to begin with (section 2.6).
 
-		If your account is suspended, we keep a record of the suspension — when it was applied, how long for, and the reason it was reported under — for as long as the suspension applies, along with the text of any appeal you send us. Both are removed with the rest of your account when it is deleted.
+		If your account is suspended, we keep a record of the suspension — when it was applied, how long for, and the reason it was reported under — for as long as the suspension applies, along with the text of any appeal you send us and of our replies to it. Both are removed with the rest of your account when it is deleted.
 
 	12. Age
 
