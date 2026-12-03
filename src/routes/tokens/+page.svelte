@@ -9,7 +9,7 @@
 	<PageHeader
 		eyebrow="Tokens"
 		title="A point you earn by helping somebody"
-		lede="Tokens are in-app points, earned by practising and teaching and spent on a streak freeze, a missed day or something cosmetic. They cannot be bought, sold, traded or withdrawn, and there is no chain behind them. Here is how they are earned, capped and spent."
+		lede="Tokens are in-app points, earned by practising and teaching and spent on a streak freeze, a missed day or something cosmetic. They are not sold on their own — paying for Pro adds 1,500 a month — and they cannot be sold, traded or withdrawn. There is no chain behind them. Here is how they are earned, capped and spent."
 	/>
 
 	<!--

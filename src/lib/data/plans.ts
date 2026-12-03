@@ -23,7 +23,9 @@ export const compareRows: CompareRow[] = [
 	{ label: 'Languages you learn', free: '1', pro: 'Up to 5' },
 	{ label: 'Gender and city filters', free: false, pro: true },
 	{ label: 'See who viewed your profile', free: false, pro: true },
-	{ label: 'Copilot · Beta', free: 'Daily allowance', pro: 'Larger allowance' }
+	{ label: 'Copilot · Beta', free: 'Daily allowance', pro: 'Larger allowance' },
+	{ label: 'Tokens every month', free: false, pro: '1,500' },
+	{ label: 'Give a partner a week of Pro', free: false, pro: 'Once a month' }
 ];
 
 /** The card lists on /plans. */
@@ -40,5 +42,7 @@ export const proCard = [
 	'Unlimited new chats',
 	'Unlimited translations',
 	'See who viewed you',
-	'Up to 5 languages you learn'
+	'Up to 5 languages you learn',
+	'1,500 tokens every month',
+	'A week of Pro to give a partner, every month'
 ];

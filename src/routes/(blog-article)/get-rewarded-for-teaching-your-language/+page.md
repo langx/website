@@ -41,7 +41,7 @@ them with yours.
   "A message earns 1 token; correcting someone's sentence or answering a pronunciation request earns 10.",
   "Corrections have no overall daily cap, only a per-person one: up to 10 corrections a day of any one partner's sentences pay. Messages pay up to 200 a day, at most 60 from any one person.",
   "Tokens buy a streak freeze, a filled-in day and cosmetics, never a paid feature.",
-  "They are not a cryptocurrency: they cannot be bought, sold, traded or withdrawn."
+  "They are not a cryptocurrency: they cannot be sold, traded or withdrawn, and paying for Pro is the only way money brings any: 1,500 a month."
 ]} />
 
 ## A correction is worth ten messages
@@ -114,8 +114,8 @@ with them.
 ## What they are not
 
 LangX Token is **not a cryptocurrency**. It is not on a blockchain, it cannot
-be bought, sold, traded, sent to someone else or withdrawn, and it has no cash
-value. An earlier version of LangX described something tradable; that was
+be sold, traded, sent to someone else or withdrawn, and it has no cash
+value. It is not sold on its own; a paid Pro plan adds 1,500 a month. An earlier version of LangX described something tradable; that was
 never built and is not planned. If you had tokens in the old app, your balance
 carried over, divided by 100 — [the reasoning is here](/welcome-back).
 

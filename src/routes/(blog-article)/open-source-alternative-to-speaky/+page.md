@@ -150,7 +150,7 @@ LangX has no ads and no advertising identifiers. It does use product analytics: 
 
 ### Streaks, leaderboards and tokens
 
-Daily streaks, leaderboards and the [LangX Token](/tokens) reward showing up and helping others. The token is an in-app point for streak freezes and cosmetics; it cannot be bought, sold or withdrawn.
+Daily streaks, leaderboards and the [LangX Token](/tokens) reward showing up and helping others. The token is an in-app point for streak freezes and cosmetics; it cannot be sold or withdrawn, and it is not sold on its own: paying for Pro adds 1,500 a month.
 
 ## Is LangX a free Speaky alternative?
 

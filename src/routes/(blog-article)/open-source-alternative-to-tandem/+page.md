@@ -148,7 +148,7 @@ LangX has no ads and no advertising identifiers, and nothing is sold. It does us
 
 ### Small daily habits built in
 
-Daily streaks, weekly to all-time leaderboards and the [LangX Token](/tokens) reward showing up and correcting others. The token is an in-app point for streak freezes and cosmetics. It cannot be bought, sold or withdrawn.
+Daily streaks, weekly to all-time leaderboards and the [LangX Token](/tokens) reward showing up and correcting others. The token is an in-app point for streak freezes and cosmetics. It cannot be sold or withdrawn, and it is not sold on its own: paying for Pro adds 1,500 a month.
 
 ## Is LangX a free Tandem alternative?
 

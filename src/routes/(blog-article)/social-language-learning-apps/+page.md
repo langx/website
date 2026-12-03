@@ -103,7 +103,7 @@ Compare: [LangX vs Tandem](/open-source-alternative-to-tandem), or read [Tandem 
 
 [LangX](https://get.langx.io) is our app. It matches in **both directions**: you only see people who speak the language you are learning and are learning one you speak, so every conversation is useful to both of you. Hold any message to correct it. In the Feed people share a photo, a video or a few sentences from their day, and a post can ask the community for a correction or for a recording of how it is said. Corrections and replies are **unlimited on every plan**.
 
-- **Why it is social:** every "lesson" is a person. Around the chat there is translation, voice, photo and video messages, read-aloud, daily streaks, leaderboards (week, month, year and all time) and the [LangX Token](/tokens), an in-app point you earn by talking and correcting. It is not money and cannot be bought or sold.
+- **Why it is social:** every "lesson" is a person. Around the chat there is translation, voice, photo and video messages, read-aloud, daily streaks, leaderboards (week, month, year and all time) and the [LangX Token](/tokens), an in-app point you earn by talking and correcting. It is not money and cannot be sold; paying for Pro adds 1,500 a month.
 - **Good for:** learners who want feedback at the center of the conversation, no ads, and code they can read: the app is [open source under BSD-3](https://github.com/langx/langx).
 - **Watch out for:** the community is much smaller than HelloTalk's or Tandem's, so rarer language pairs can take longer. There are no group voice rooms, and voice and video calls are on iPhone and the web for now (coming to Android). Free lets you start 5 new conversations and use 20 translations a day; [Pro](/plans) raises those.
 
