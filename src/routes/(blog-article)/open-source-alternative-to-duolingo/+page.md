@@ -156,7 +156,7 @@ The LangX app and API are public on [GitHub](https://github.com/langx/langx) und
 
 ### Familiar habits, different content
 
-If you like Duolingo's streak, you will feel at home: LangX has daily streaks, leaderboards and the [LangX Token](/tokens), an in-app point you earn by messaging and correcting others. It cannot be bought, sold or withdrawn. The difference is what the streak is for: a conversation instead of a lesson. Our post on [staying motivated](/how-to-stay-motivated-while-learning-a-new-language) has more on building the habit.
+If you like Duolingo's streak, you will feel at home: LangX has daily streaks, leaderboards and the [LangX Token](/tokens), an in-app point you earn by messaging and correcting others. It cannot be sold or withdrawn, and it is not sold on its own: paying for Pro adds 1,500 a month. The difference is what the streak is for: a conversation instead of a lesson. Our post on [staying motivated](/how-to-stay-motivated-while-learning-a-new-language) has more on building the habit.
 
 ### No ads
 

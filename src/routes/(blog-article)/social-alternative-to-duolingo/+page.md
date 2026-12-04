@@ -94,7 +94,7 @@ Stuck on a word? Translate it inside the chat (20 translations a day on Free, un
 If the game side is what you love about Duolingo, it is here too:
 
 - **Daily streaks**, with milestone bonuses at 7, 30, 100 and 365 days and beyond.
-- **The [LangX Token](/tokens)**, an in-app point you earn by sending messages, correcting other people's sentences and answering pronunciation requests. Spend it on streak freezes, stickers and cosmetic frames and titles. It is a point, not money: it cannot be bought, sold, traded or withdrawn.
+- **The [LangX Token](/tokens)**, an in-app point you earn by sending messages, correcting other people's sentences and answering pronunciation requests. Spend it on streak freezes, stickers and cosmetic frames and titles. It is a point, not money: it cannot be sold, traded or withdrawn, and it is not sold on its own: paying for Pro adds 1,500 a month.
 - **Leaderboards** by week, month, year and all time, so there is always a table you can climb.
 
 The difference from Duolingo is what earns the points. On LangX you climb by talking to people and helping them learn your language.

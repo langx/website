@@ -140,7 +140,7 @@ InterPals does not list a correction tool, so a partner who wants to fix your se
 
 ### Learning tools around the conversation
 
-LangX adds the things a learner reaches for mid-conversation: translation inside the chat, read-aloud so you hear how a message sounds, voice and photo messages, daily streaks, leaderboards and the [LangX Token](/tokens), an in-app point you earn by messaging and correcting others. It cannot be bought, sold or withdrawn.
+LangX adds the things a learner reaches for mid-conversation: translation inside the chat, read-aloud so you hear how a message sounds, voice and photo messages, daily streaks, leaderboards and the [LangX Token](/tokens), an in-app point you earn by messaging and correcting others. It cannot be sold or withdrawn, and it is not sold on its own: paying for Pro adds 1,500 a month.
 
 ### Similar limits on new contacts, different reasons
 

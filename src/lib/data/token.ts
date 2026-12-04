@@ -12,7 +12,8 @@ export const tokenEarning = [
 	{ action: "Correct someone else's sentence", amount: '10' },
 	{ action: 'Answer a pronunciation request with a recording', amount: '10' },
 	{ action: 'First conversation where both of you have spoken', amount: '15' },
-	{ action: 'Finish a review in Echo (ten cards)', amount: '5' }
+	{ action: 'Finish a review in Echo (ten cards)', amount: '5' },
+	{ action: 'Each month you pay for Pro', amount: '1,500' }
 ];
 
 export const tokenCaps = [
@@ -73,7 +74,7 @@ export const tokenGift = {
 
 /** The full list, phrased so it can be read as a promise rather than a disclaimer. */
 export const tokenIsNot = [
-	'It cannot be bought — there is no way to purchase tokens, with money or anything else.',
+	'It is not sold on its own. The one way money brings tokens is a paid Pro plan, which adds 1,500 at the start of each month. Those count towards your balance, not the leaderboards.',
 	'It cannot be sold, traded or staked. There is no exchange, no market, no marketplace, and none is planned.',
 	'It cannot be sent to another user. A sticker pack you give someone is bought with your tokens and moves none: their balance does not change.',
 	'It cannot be withdrawn. It does not leave the app.',

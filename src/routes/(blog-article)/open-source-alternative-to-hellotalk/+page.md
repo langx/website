@@ -144,7 +144,7 @@ LangX shows no ads and uses no advertising identifiers. It does have product ana
 
 ### Streaks and tokens instead of livestreams
 
-Instead of livestreams and rooms, LangX keeps you coming back with daily streaks, leaderboards and the [LangX Token](/tokens), an in-app point you earn by messaging and correcting others. It cannot be bought, sold or withdrawn.
+Instead of livestreams and rooms, LangX keeps you coming back with daily streaks, leaderboards and the [LangX Token](/tokens), an in-app point you earn by messaging and correcting others. It cannot be sold or withdrawn, and it is not sold on its own: paying for Pro adds 1,500 a month.
 
 ## Is LangX a free HelloTalk alternative?
 
