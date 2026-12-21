@@ -1,49 +1,49 @@
-# langx.io rankings, 2026-12-06 to 2026-12-12
+# langx.io rankings, 2026-12-12 to 2026-12-18
 
-Google Search Console, web search, property `sc-domain:langx.io`. Compared with 2026-11-29 to 2026-12-05. Position is the average rank when the page was shown; ↑ means it moved up. Queries with fewer than 20 impressions in either week are left out of the movers, since one search can swing them by whole places. Google hides rare queries, so a tracked keyword can be missing even when the page ranks for it.
+Google Search Console, web search, property `sc-domain:langx.io`. Compared with 2026-12-05 to 2026-12-11. Position is the average rank when the page was shown; ↑ means it moved up. Queries with fewer than 20 impressions in either week are left out of the movers, since one search can swing them by whole places. Google hides rare queries, so a tracked keyword can be missing even when the page ranks for it.
 
 ## Totals
 
 |  | This week | Week before |
 | --- | --- | --- |
-| Clicks | 836 | 852 |
-| Impressions | 58,682 | 57,150 |
-| CTR | 1.4% | 1.5% |
-| Average position | 7.2 | 7.0 |
+| Clicks | 650 | 879 |
+| Impressions | 59,960 | 58,295 |
+| CTR | 1.1% | 1.5% |
+| Average position | 8.0 | 7.1 |
 
 ## Trends
 
-The last 12 weeks, 2026-09-20 to 2026-12-12. Each point is the seven days ending on the date shown; the last one is this report’s week.
+The last 12 weeks, 2026-09-26 to 2026-12-18. Each point is the seven days ending on the date shown; the last one is this report’s week.
 
 ```mermaid
 xychart-beta
   title "Clicks per week"
-  x-axis ["Sep 26", "Oct 3", "Oct 10", "Oct 17", "Oct 24", "Oct 31", "Nov 7", "Nov 14", "Nov 21", "Nov 28", "Dec 5", "Dec 12"]
+  x-axis ["Oct 2", "Oct 9", "Oct 16", "Oct 23", "Oct 30", "Nov 6", "Nov 13", "Nov 20", "Nov 27", "Dec 4", "Dec 11", "Dec 18"]
   y-axis "Clicks" 0 --> 1000
-  bar [92, 137, 149, 213, 197, 217, 287, 362, 468, 692, 852, 836]
+  bar [134, 139, 214, 191, 225, 272, 323, 486, 639, 834, 879, 650]
 ```
 
-Sep 26: 92 · Oct 3: 137 · Oct 10: 149 · Oct 17: 213 · Oct 24: 197 · Oct 31: 217 · Nov 7: 287 · Nov 14: 362 · Nov 21: 468 · Nov 28: 692 · Dec 5: 852 · Dec 12: 836
+Oct 2: 134 · Oct 9: 139 · Oct 16: 214 · Oct 23: 191 · Oct 30: 225 · Nov 6: 272 · Nov 13: 323 · Nov 20: 486 · Nov 27: 639 · Dec 4: 834 · Dec 11: 879 · Dec 18: 650
 
 ```mermaid
 xychart-beta
   title "Impressions per week"
-  x-axis ["Sep 26", "Oct 3", "Oct 10", "Oct 17", "Oct 24", "Oct 31", "Nov 7", "Nov 14", "Nov 21", "Nov 28", "Dec 5", "Dec 12"]
+  x-axis ["Oct 2", "Oct 9", "Oct 16", "Oct 23", "Oct 30", "Nov 6", "Nov 13", "Nov 20", "Nov 27", "Dec 4", "Dec 11", "Dec 18"]
   y-axis "Impressions" 0 --> 100000
-  bar [8114, 11232, 12090, 14046, 13978, 15597, 19642, 25641, 32095, 46449, 57150, 58682]
+  bar [11776, 11513, 14211, 13853, 15345, 18736, 24559, 31781, 43237, 57262, 58295, 59960]
 ```
 
-Sep 26: 8,114 · Oct 3: 11,232 · Oct 10: 12,090 · Oct 17: 14,046 · Oct 24: 13,978 · Oct 31: 15,597 · Nov 7: 19,642 · Nov 14: 25,641 · Nov 21: 32,095 · Nov 28: 46,449 · Dec 5: 57,150 · Dec 12: 58,682
+Oct 2: 11,776 · Oct 9: 11,513 · Oct 16: 14,211 · Oct 23: 13,853 · Oct 30: 15,345 · Nov 6: 18,736 · Nov 13: 24,559 · Nov 20: 31,781 · Nov 27: 43,237 · Dec 4: 57,262 · Dec 11: 58,295 · Dec 18: 59,960
 
 ```mermaid
 xychart-beta
   title "Average position per week"
-  x-axis ["Sep 26", "Oct 3", "Oct 10", "Oct 17", "Oct 24", "Oct 31", "Nov 7", "Nov 14", "Nov 21", "Nov 28", "Dec 5", "Dec 12"]
+  x-axis ["Oct 2", "Oct 9", "Oct 16", "Oct 23", "Oct 30", "Nov 6", "Nov 13", "Nov 20", "Nov 27", "Dec 4", "Dec 11", "Dec 18"]
   y-axis "Position" 8 --> 6
-  line [7.1, 7.4, 7.2, 6.7, 6.9, 6.9, 7, 7.1, 6.4, 6.5, 7, 7.2]
+  line [7.3, 7.3, 6.8, 6.9, 6.9, 7, 7.1, 6.5, 6.4, 7, 7.1, 8]
 ```
 
-Sep 26: 7.1 · Oct 3: 7.4 · Oct 10: 7.2 · Oct 17: 6.7 · Oct 24: 6.9 · Oct 31: 6.9 · Nov 7: 7.0 · Nov 14: 7.1 · Nov 21: 6.4 · Nov 28: 6.5 · Dec 5: 7.0 · Dec 12: 7.2
+Oct 2: 7.3 · Oct 9: 7.3 · Oct 16: 6.8 · Oct 23: 6.9 · Oct 30: 6.9 · Nov 6: 7.0 · Nov 13: 7.1 · Nov 20: 6.5 · Nov 27: 6.4 · Dec 4: 7.0 · Dec 11: 7.1 · Dec 18: 8.0
 
 Lower is better. The axis runs from the worst position at the bottom to the best at the top, so a rising line is a gain.
 
@@ -60,12 +60,12 @@ config:
 ---
 xychart-beta
   title "Queries at position 1–3"
-  x-axis ["Sep 26", "Oct 3", "Oct 10", "Oct 17", "Oct 24", "Oct 31", "Nov 7", "Nov 14", "Nov 21", "Nov 28", "Dec 5", "Dec 12"]
+  x-axis ["Oct 2", "Oct 9", "Oct 16", "Oct 23", "Oct 30", "Nov 6", "Nov 13", "Nov 20", "Nov 27", "Dec 4", "Dec 11", "Dec 18"]
   y-axis "Queries" 0 --> 1000
-  bar [46, 65, 69, 133, 86, 136, 154, 220, 376, 510, 713, 640]
+  bar [64, 71, 128, 87, 131, 152, 203, 356, 500, 677, 659, 524]
 ```
 
-Sep 26: 46 · Oct 3: 65 · Oct 10: 69 · Oct 17: 133 · Oct 24: 86 · Oct 31: 136 · Nov 7: 154 · Nov 14: 220 · Nov 21: 376 · Nov 28: 510 · Dec 5: 713 · Dec 12: 640
+Oct 2: 64 · Oct 9: 71 · Oct 16: 128 · Oct 23: 87 · Oct 30: 131 · Nov 6: 152 · Nov 13: 203 · Nov 20: 356 · Nov 27: 500 · Dec 4: 677 · Dec 11: 659 · Dec 18: 524
 
 ```mermaid
 ---
@@ -76,12 +76,12 @@ config:
 ---
 xychart-beta
   title "Queries at position 4–10"
-  x-axis ["Sep 26", "Oct 3", "Oct 10", "Oct 17", "Oct 24", "Oct 31", "Nov 7", "Nov 14", "Nov 21", "Nov 28", "Dec 5", "Dec 12"]
+  x-axis ["Oct 2", "Oct 9", "Oct 16", "Oct 23", "Oct 30", "Nov 6", "Nov 13", "Nov 20", "Nov 27", "Dec 4", "Dec 11", "Dec 18"]
   y-axis "Queries" 0 --> 2000
-  bar [516, 420, 406, 493, 456, 529, 713, 899, 1021, 1303, 1617, 1839]
+  bar [427, 394, 481, 469, 506, 686, 851, 1036, 1219, 1568, 1815, 1927]
 ```
 
-Sep 26: 516 · Oct 3: 420 · Oct 10: 406 · Oct 17: 493 · Oct 24: 456 · Oct 31: 529 · Nov 7: 713 · Nov 14: 899 · Nov 21: 1,021 · Nov 28: 1,303 · Dec 5: 1,617 · Dec 12: 1,839
+Oct 2: 427 · Oct 9: 394 · Oct 16: 481 · Oct 23: 469 · Oct 30: 506 · Nov 6: 686 · Nov 13: 851 · Nov 20: 1,036 · Nov 27: 1,219 · Dec 4: 1,568 · Dec 11: 1,815 · Dec 18: 1,927
 
 ```mermaid
 ---
@@ -92,12 +92,12 @@ config:
 ---
 xychart-beta
   title "Queries at position 11–20"
-  x-axis ["Sep 26", "Oct 3", "Oct 10", "Oct 17", "Oct 24", "Oct 31", "Nov 7", "Nov 14", "Nov 21", "Nov 28", "Dec 5", "Dec 12"]
+  x-axis ["Oct 2", "Oct 9", "Oct 16", "Oct 23", "Oct 30", "Nov 6", "Nov 13", "Nov 20", "Nov 27", "Dec 4", "Dec 11", "Dec 18"]
   y-axis "Queries" 0 --> 1000
-  bar [66, 78, 84, 95, 87, 106, 198, 233, 238, 349, 556, 635]
+  bar [83, 82, 99, 86, 101, 176, 232, 246, 340, 521, 641, 754]
 ```
 
-Sep 26: 66 · Oct 3: 78 · Oct 10: 84 · Oct 17: 95 · Oct 24: 87 · Oct 31: 106 · Nov 7: 198 · Nov 14: 233 · Nov 21: 238 · Nov 28: 349 · Dec 5: 556 · Dec 12: 635
+Oct 2: 83 · Oct 9: 82 · Oct 16: 99 · Oct 23: 86 · Oct 30: 101 · Nov 6: 176 · Nov 13: 232 · Nov 20: 246 · Nov 27: 340 · Dec 4: 521 · Dec 11: 641 · Dec 18: 754
 
 ```mermaid
 ---
@@ -108,16 +108,16 @@ config:
 ---
 xychart-beta
   title "Queries at position 21+"
-  x-axis ["Sep 26", "Oct 3", "Oct 10", "Oct 17", "Oct 24", "Oct 31", "Nov 7", "Nov 14", "Nov 21", "Nov 28", "Dec 5", "Dec 12"]
-  y-axis "Queries" 0 --> 500
-  bar [71, 130, 109, 81, 74, 85, 127, 150, 123, 150, 315, 371]
+  x-axis ["Oct 2", "Oct 9", "Oct 16", "Oct 23", "Oct 30", "Nov 6", "Nov 13", "Nov 20", "Nov 27", "Dec 4", "Dec 11", "Dec 18"]
+  y-axis "Queries" 0 --> 1000
+  bar [134, 112, 88, 76, 76, 118, 144, 136, 129, 293, 357, 552]
 ```
 
-Sep 26: 71 · Oct 3: 130 · Oct 10: 109 · Oct 17: 81 · Oct 24: 74 · Oct 31: 85 · Nov 7: 127 · Nov 14: 150 · Nov 21: 123 · Nov 28: 150 · Dec 5: 315 · Dec 12: 371
+Oct 2: 134 · Oct 9: 112 · Oct 16: 88 · Oct 23: 76 · Oct 30: 76 · Nov 6: 118 · Nov 13: 144 · Nov 20: 136 · Nov 27: 129 · Dec 4: 293 · Dec 11: 357 · Dec 18: 552
 
 ### Tracked keywords over time
 
-Average position per week for the tracked keywords seen in at least 3 weeks, the 6 with the most impressions first. Weeks the keyword was not seen are skipped, so the points are not always evenly spaced in time. 31 more have enough weeks but fewer impressions. 8 more were seen in fewer than 3 weeks.
+Average position per week for the tracked keywords seen in at least 3 weeks, the 6 with the most impressions first. Weeks the keyword was not seen are skipped, so the points are not always evenly spaced in time. 29 more have enough weeks but fewer impressions. 8 more were seen in fewer than 3 weeks.
 
 ```mermaid
 ---
@@ -128,12 +128,12 @@ config:
 ---
 xychart-beta
   title "langx"
-  x-axis ["Sep 26", "Oct 3", "Oct 10", "Oct 17", "Oct 24", "Oct 31", "Nov 7", "Nov 14", "Nov 21", "Nov 28", "Dec 5", "Dec 12"]
+  x-axis ["Oct 2", "Oct 9", "Oct 16", "Oct 23", "Oct 30", "Nov 6", "Nov 13", "Nov 20", "Nov 27", "Dec 4", "Dec 11", "Dec 18"]
   y-axis "Position" 7 --> 1
-  line [3.8, 1.9, 4.9, 3.2, 2.9, 2.9, 4.3, 5.9, 5.7, 4.4, 4.4, 6.2]
+  line [2, 4.7, 3.2, 3, 2.8, 4.4, 6, 5.5, 4.5, 4.5, 5.9, 5.4]
 ```
 
-Sep 26: 3.8 · Oct 3: 1.9 · Oct 10: 4.9 · Oct 17: 3.2 · Oct 24: 2.9 · Oct 31: 2.9 · Nov 7: 4.3 · Nov 14: 5.9 · Nov 21: 5.7 · Nov 28: 4.4 · Dec 5: 4.4 · Dec 12: 6.2
+Oct 2: 2.0 · Oct 9: 4.7 · Oct 16: 3.2 · Oct 23: 3.0 · Oct 30: 2.8 · Nov 6: 4.4 · Nov 13: 6.0 · Nov 20: 5.5 · Nov 27: 4.5 · Dec 4: 4.5 · Dec 11: 5.9 · Dec 18: 5.4
 
 ```mermaid
 ---
@@ -144,12 +144,12 @@ config:
 ---
 xychart-beta
   title "free language learning apps"
-  x-axis ["Oct 10", "Oct 17", "Oct 24", "Oct 31", "Nov 7", "Nov 14", "Nov 21", "Nov 28", "Dec 5", "Dec 12"]
+  x-axis ["Oct 9", "Oct 16", "Oct 23", "Oct 30", "Nov 6", "Nov 13", "Nov 20", "Nov 27", "Dec 4", "Dec 11", "Dec 18"]
   y-axis "Position" 19 --> 7
-  line [19, 10.8, 10.4, 12.2, 10.5, 10.7, 9.2, 7.5, 8, 9.3]
+  line [19, 10.8, 10.4, 10.7, 10.9, 10.6, 9.6, 7.5, 7.9, 9.1, 7.9]
 ```
 
-Oct 10: 19.0 · Oct 17: 10.8 · Oct 24: 10.4 · Oct 31: 12.2 · Nov 7: 10.5 · Nov 14: 10.7 · Nov 21: 9.2 · Nov 28: 7.5 · Dec 5: 8.0 · Dec 12: 9.3
+Oct 9: 19.0 · Oct 16: 10.8 · Oct 23: 10.4 · Oct 30: 10.7 · Nov 6: 10.9 · Nov 13: 10.6 · Nov 20: 9.6 · Nov 27: 7.5 · Dec 4: 7.9 · Dec 11: 9.1 · Dec 18: 7.9
 
 ```mermaid
 ---
@@ -160,12 +160,12 @@ config:
 ---
 xychart-beta
   title "red in different languages"
-  x-axis ["Sep 26", "Oct 3", "Oct 10", "Oct 17", "Oct 24", "Oct 31", "Nov 7", "Nov 14", "Nov 21", "Nov 28", "Dec 5", "Dec 12"]
+  x-axis ["Oct 2", "Oct 9", "Oct 16", "Oct 23", "Oct 30", "Nov 6", "Nov 13", "Nov 20", "Nov 27", "Dec 4", "Dec 11", "Dec 18"]
   y-axis "Position" 9 --> 3
-  line [7.8, 7.5, 7.7, 7.8, 7.1, 8, 7.7, 6.7, 5.3, 5.5, 3.8, 3.7]
+  line [7.5, 7.7, 7.9, 7.1, 7.8, 8, 6.8, 5.5, 5.5, 4.1, 3.4, 3.3]
 ```
 
-Sep 26: 7.8 · Oct 3: 7.5 · Oct 10: 7.7 · Oct 17: 7.8 · Oct 24: 7.1 · Oct 31: 8.0 · Nov 7: 7.7 · Nov 14: 6.7 · Nov 21: 5.3 · Nov 28: 5.5 · Dec 5: 3.8 · Dec 12: 3.7
+Oct 2: 7.5 · Oct 9: 7.7 · Oct 16: 7.9 · Oct 23: 7.1 · Oct 30: 7.8 · Nov 6: 8.0 · Nov 13: 6.8 · Nov 20: 5.5 · Nov 27: 5.5 · Dec 4: 4.1 · Dec 11: 3.4 · Dec 18: 3.3
 
 ```mermaid
 ---
@@ -176,12 +176,12 @@ config:
 ---
 xychart-beta
   title "language exchange app"
-  x-axis ["Sep 26", "Oct 3", "Oct 10", "Oct 17", "Oct 24", "Oct 31", "Nov 7", "Nov 14", "Nov 21", "Nov 28", "Dec 5", "Dec 12"]
-  y-axis "Position" 50 --> 8
-  line [50, 38.3, 14.9, 8.3, 12.3, 14.3, 8.9, 9.5, 9.5, 8, 8.3, 9.5]
+  x-axis ["Oct 2", "Oct 9", "Oct 16", "Oct 23", "Oct 30", "Nov 6", "Nov 13", "Nov 20", "Nov 27", "Dec 4", "Dec 11", "Dec 18"]
+  y-axis "Position" 41 --> 8
+  line [40.8, 22, 8.3, 9.8, 14.4, 9.2, 8.9, 9.2, 8.9, 8.3, 9, 11.2]
 ```
 
-Sep 26: 50.0 · Oct 3: 38.3 · Oct 10: 14.9 · Oct 17: 8.3 · Oct 24: 12.3 · Oct 31: 14.3 · Nov 7: 8.9 · Nov 14: 9.5 · Nov 21: 9.5 · Nov 28: 8.0 · Dec 5: 8.3 · Dec 12: 9.5
+Oct 2: 40.8 · Oct 9: 22.0 · Oct 16: 8.3 · Oct 23: 9.8 · Oct 30: 14.4 · Nov 6: 9.2 · Nov 13: 8.9 · Nov 20: 9.2 · Nov 27: 8.9 · Dec 4: 8.3 · Dec 11: 9.0 · Dec 18: 11.2
 
 ```mermaid
 ---
@@ -192,12 +192,12 @@ config:
 ---
 xychart-beta
   title "language exchange discord"
-  x-axis ["Oct 17", "Oct 24", "Oct 31", "Nov 7", "Nov 14", "Nov 21", "Nov 28", "Dec 5", "Dec 12"]
+  x-axis ["Oct 16", "Oct 23", "Oct 30", "Nov 6", "Nov 13", "Nov 20", "Nov 27", "Dec 4", "Dec 11", "Dec 18"]
   y-axis "Position" 9 --> 6
-  line [8.2, 7.6, 6.8, 8.3, 8.5, 8.4, 8, 8.9, 8.1]
+  line [8.4, 7.6, 7, 7.7, 8.4, 8.6, 8, 8.8, 8.3, 8.4]
 ```
 
-Oct 17: 8.2 · Oct 24: 7.6 · Oct 31: 6.8 · Nov 7: 8.3 · Nov 14: 8.5 · Nov 21: 8.4 · Nov 28: 8.0 · Dec 5: 8.9 · Dec 12: 8.1
+Oct 16: 8.4 · Oct 23: 7.6 · Oct 30: 7.0 · Nov 6: 7.7 · Nov 13: 8.4 · Nov 20: 8.6 · Nov 27: 8.0 · Dec 4: 8.8 · Dec 11: 8.3 · Dec 18: 8.4
 
 ```mermaid
 ---
@@ -208,39 +208,39 @@ config:
 ---
 xychart-beta
   title "freedom in different languages"
-  x-axis ["Sep 26", "Oct 3", "Oct 10", "Oct 17", "Oct 24", "Oct 31", "Nov 7", "Nov 14", "Nov 21", "Nov 28", "Dec 5", "Dec 12"]
+  x-axis ["Oct 2", "Oct 9", "Oct 16", "Oct 23", "Oct 30", "Nov 6", "Nov 13", "Nov 20", "Nov 27", "Dec 4", "Dec 11", "Dec 18"]
   y-axis "Position" 8 --> 4
-  line [7, 5.9, 5.1, 6.3, 7.1, 5.9, 6.8, 6.3, 4.6, 4.7, 5, 4.5]
+  line [6.2, 5.1, 6.2, 7.1, 5.9, 6.9, 6.3, 4.7, 4.7, 5.1, 4.6, 5.9]
 ```
 
-Sep 26: 7.0 · Oct 3: 5.9 · Oct 10: 5.1 · Oct 17: 6.3 · Oct 24: 7.1 · Oct 31: 5.9 · Nov 7: 6.8 · Nov 14: 6.3 · Nov 21: 4.6 · Nov 28: 4.7 · Dec 5: 5.0 · Dec 12: 4.5
+Oct 2: 6.2 · Oct 9: 5.1 · Oct 16: 6.2 · Oct 23: 7.1 · Oct 30: 5.9 · Nov 6: 6.9 · Nov 13: 6.3 · Nov 20: 4.7 · Nov 27: 4.7 · Dec 4: 5.1 · Dec 11: 4.6 · Dec 18: 5.9
 
 ## Tracked keywords
 
 | Keyword | Position | Clicks | Impressions |
 | --- | --- | --- | --- |
-| langx | 6.2 (↓1.8) | 115 | 409 |
-| langx app | — | 0 | 0 |
-| language exchange app | 9.5 (↓1.1) | 0 | 214 |
-| free language exchange app | 9.0 (↑3.0) | 0 | 3 |
+| langx | 5.4 (↑0.5) | 92 | 310 |
+| langx app | 1.4 | 0 | 5 |
+| language exchange app | 11.2 (↓2.3) | 0 | 81 |
+| free language exchange app | 7.0 (↑2.0) | 0 | 3 |
 | open source language exchange app | — | 0 | 0 |
-| best language exchange apps | 12.6 (↓1.6) | 0 | 78 |
-| best language exchange app | 10.0 (↓0.8) | 0 | 10 |
-| tandem alternative | 7.8 (↑0.3) | 0 | 4 |
-| hellotalk alternative | 8.3 (↓5.6) | 0 | 4 |
-| apps like hellotalk | 9.2 (↓3.2) | 0 | 13 |
-| tandem vs hellotalk | 11.5 (↓2.5) | 0 | 12 |
-| hellotalk vs tandem | 16.5 (↓9.3) | 0 | 4 |
-| is hellotalk free | 7.9 (↑0.1) | 0 | 103 |
+| best language exchange apps | 13.2 (↓1.2) | 0 | 52 |
+| best language exchange app | 16.1 (↓7.7) | 0 | 9 |
+| tandem alternative | 5.7 (↑4.3) | 0 | 9 |
+| hellotalk alternative | 5.0 (↑3.5) | 0 | 1 |
+| apps like hellotalk | 10.1 (↓1.9) | 0 | 7 |
+| tandem vs hellotalk | 10.3 (↑1.7) | 0 | 12 |
+| hellotalk vs tandem | 6.0 (↑13.0) | 0 | 2 |
+| is hellotalk free | 7.4 (↑0.6) | 0 | 48 |
 | is tandem free | — | 0 | 0 |
-| language exchange partner online | 19.0 (↓3.8) | 0 | 1 |
-| how to find a language exchange partner | 9.0 (↓8.0) | 0 | 1 |
-| what is a language exchange | 6.0 (↓0.7) | 0 | 7 |
+| language exchange partner online | 18.0 (↓1.7) | 0 | 2 |
+| how to find a language exchange partner | — (was 9.0) | 0 | 0 |
+| what is a language exchange | 7.2 (↓1.2) | 0 | 5 |
 | language exchange conversation topics | — | 0 | 0 |
 | duolingo alternatives for speaking | — | 0 | 0 |
 | how many words do you need to be fluent | — | 0 | 0 |
 | most common words in spanish | — | 0 | 0 |
-| spanish vocabulary test | 4.7 (↓1.9) | 0 | 23 |
+| spanish vocabulary test | 4.8 (↓0.1) | 0 | 86 |
 | guess the language game | — | 0 | 0 |
 | open source alternative to tandem | — | 0 | 0 |
 | open source alternative to hellotalk | — | 0 | 0 |
@@ -248,161 +248,167 @@ Sep 26: 7.0 · Oct 3: 5.9 · Oct 10: 5.1 · Oct 17: 6.3 · Oct 24: 7.1 · Oct 31
 | langx vs hellotalk | — | 0 | 0 |
 | social alternative to duolingo | — | 0 | 0 |
 | duolingo with real people | — | 0 | 0 |
-| social language learning apps | 1.0 (↑1.0) | 0 | 1 |
-| best language learning apps | 37.9 (↓8.2) | 0 | 13 |
-| free language learning apps | 9.3 (↓1.3) | 0 | 91 |
-| free language exchange apps | 6.6 (↑1.2) | 1 | 8 |
+| social language learning apps | — (was 1.0) | 0 | 0 |
+| best language learning apps | 44.0 (↓5.9) | 0 | 13 |
+| free language learning apps | 7.9 (↑1.2) | 1 | 188 |
+| free language exchange apps | 10.0 (↓3.3) | 0 | 6 |
 | can you become fluent with duolingo | — | 0 | 0 |
-| best language exchange apps 2026 | 2.0 (=) | 0 | 3 |
-| best language exchange apps for beginners | 7.4 (↓0.1) | 0 | 17 |
-| language exchange apps | 13.1 (↓3.7) | 0 | 63 |
+| best language exchange apps 2026 | — (was 1.8) | 0 | 0 |
+| best language exchange apps for beginners | 10.0 (↓2.8) | 0 | 3 |
+| language exchange apps | 10.5 (↑2.4) | 0 | 61 |
 | how long does it take to learn a language | — | 0 | 0 |
 | easiest languages to learn for english speakers | — | 0 | 0 |
 | shadowing technique | — | 0 | 0 |
 | comprehensible input | — | 0 | 0 |
-| spaced repetition language learning | 9.7 (↑3.0) | 0 | 17 |
-| best pen pal apps | — (was 10.2) | 0 | 0 |
-| language exchange discord | 8.1 (↑0.8) | 2 | 68 |
+| spaced repetition language learning | 13.0 (↓3.1) | 0 | 11 |
+| best pen pal apps | 14.0 (↓6.0) | 0 | 1 |
+| language exchange discord | 8.4 (↓0.1) | 0 | 28 |
 | language exchange meetup | — | 0 | 0 |
-| is hellotalk safe | 4.4 (=) | 2 | 119 |
-| is tandem safe | 3.1 (↓0.3) | 0 | 11 |
-| malayalam alphabet | — (was 10.0) | 0 | 0 |
-| most common tagalog words | 5.0 (↑2.0) | 0 | 2 |
+| is hellotalk safe | 4.8 (↓0.3) | 3 | 61 |
+| is tandem safe | 3.7 (↓0.9) | 0 | 28 |
+| malayalam alphabet | 8.2 | 0 | 88 |
+| most common tagalog words | 8.2 (↓3.2) | 0 | 6 |
 | most common afrikaans words | — | 0 | 0 |
 | princess in different languages | — | 0 | 0 |
-| freedom in different languages | 4.5 (↑0.5) | 0 | 53 |
-| soul in different languages | 5.2 (↑1.3) | 1 | 57 |
-| aunt in different languages | 3.0 (↑0.3) | 1 | 16 |
-| boss in different languages | 3.4 (↑0.1) | 1 | 9 |
-| red in different languages | 3.7 (↑0.1) | 0 | 87 |
+| freedom in different languages | 5.9 (↓1.3) | 0 | 39 |
+| soul in different languages | 5.7 (↓0.2) | 1 | 86 |
+| aunt in different languages | 3.6 (↓0.9) | 0 | 31 |
+| boss in different languages | 2.1 (↑1.7) | 0 | 16 |
+| red in different languages | 3.3 (↑0.1) | 0 | 105 |
 | black in different languages | — | 0 | 0 |
-| alone in other languages | 1.0 (↑2.0) | 0 | 1 |
-| sword in different languages | 6.1 (↓0.6) | 0 | 19 |
-| german speaking practice app | — (was 8.0) | 0 | 0 |
+| alone in other languages | 1.7 (↓0.7) | 0 | 6 |
+| sword in different languages | 6.0 (↑0.2) | 0 | 21 |
+| german speaking practice app | — | 0 | 0 |
 | german conversation app | — | 0 | 0 |
 | chinese conversation app | — | 0 | 0 |
-| apps to practice speaking french | 10.0 | 0 | 1 |
+| apps to practice speaking french | — (was 10.0) | 0 | 0 |
 
 ## Top queries
 
 | Query | Position | Clicks | Impressions | CTR |
 | --- | --- | --- | --- | --- |
-| langx | 6.2 (↓1.8) | 115 | 409 | 28.1% |
-| sun in different languages | 2.5 (↑0.5) | 6 | 209 | 2.9% |
-| 10,000 most common chinese words | 3.7 (↓1.7) | 6 | 87 | 6.9% |
-| lang x | 1.7 (↑0.2) | 6 | 26 | 23.1% |
-| earth in different languages | 2.0 (↑1.5) | 4 | 99 | 4.0% |
-| duolingo open source | 5.9 (↓1.2) | 4 | 28 | 14.3% |
-| language exchange app reviews | 1.6 (↓0.2) | 4 | 11 | 36.4% |
-| armenian alphabet | 8.5 (↓0.1) | 3 | 3,803 | 0.1% |
-| is hellotalk safe | 4.4 (=) | 2 | 119 | 1.7% |
-| language exchange discord | 8.1 (↑0.8) | 2 | 68 | 2.9% |
-| earth in other languages | 2.9 (↑1.2) | 2 | 55 | 3.6% |
-| beauty in different languages | 4.5 (↑0.9) | 2 | 31 | 6.5% |
-| best language exchange apps free | 6.1 (↑0.7) | 2 | 21 | 9.5% |
-| language exchange apps for adults | 6.9 (↑1.0) | 2 | 17 | 11.8% |
-| bank in different languages | 2.2 (↑0.4) | 2 | 6 | 33.3% |
-| langx サインイン | 6.3 (↓0.8) | 1 | 153 | 0.7% |
-| langx ログイン | 3.4 (↓0.5) | 1 | 89 | 1.1% |
-| armenian alphabet letters | 7.4 (↓0.2) | 1 | 65 | 1.5% |
-| soul in different languages | 5.2 (↑1.3) | 1 | 57 | 1.8% |
-| night in other languages | 1.9 (↓0.3) | 1 | 48 | 2.1% |
-| armenian script | 9.2 (↑0.1) | 1 | 45 | 2.2% |
-| icelandic words | 9.5 (↓0.8) | 1 | 45 | 2.2% |
-| fish in different languages | 6.4 (↓0.9) | 1 | 33 | 3.0% |
-| river in other languages | 4.5 (↑0.5) | 1 | 27 | 3.7% |
-| universe in other languages | 2.9 (=) | 1 | 27 | 3.7% |
+| langx | 5.4 (↑0.5) | 92 | 310 | 29.7% |
+| 10,000 most common chinese words | 2.9 (↑0.7) | 7 | 62 | 11.3% |
+| lang x | 1.6 (↑0.1) | 4 | 20 | 20.0% |
+| is hellotalk safe | 4.8 (↓0.3) | 3 | 61 | 4.9% |
+| sun in different languages | 3.5 (↓1.1) | 2 | 183 | 1.1% |
+| earth in different languages | 4.2 (↓2.0) | 2 | 76 | 2.6% |
+| red in other languages | 3.2 (↑0.3) | 2 | 65 | 3.1% |
+| 10000 english words with meaning | 4.2 | 2 | 12 | 16.7% |
+| librelingorelive | 5.5 (↑2.1) | 2 | 12 | 16.7% |
+| armenian alphabet | 8.8 (↓0.3) | 1 | 3,092 | 0.0% |
+| free language learning apps | 7.9 (↑1.2) | 1 | 188 | 0.5% |
+| languox.com | 5.6 | 1 | 131 | 0.8% |
+| soul in different languages | 5.7 (↓0.2) | 1 | 86 | 1.2% |
+| sun in other languages | 3.4 (↓1.6) | 1 | 81 | 1.2% |
+| earth in other languages | 4.6 (↓1.3) | 1 | 64 | 1.6% |
+| armenian alphabet letters | 7.9 (↓0.3) | 1 | 63 | 1.6% |
+| armenian script | 10.2 (↓0.8) | 1 | 60 | 1.7% |
+| freedom in other languages | 6.6 (↓1.0) | 1 | 38 | 2.6% |
+| languox | 4.4 | 1 | 33 | 3.0% |
+| sun and moon in different languages | 3.7 (↑1.9) | 1 | 30 | 3.3% |
+| rock in different languages | 3.7 (↓1.1) | 1 | 23 | 4.3% |
+| duolingo open source | 5.7 (↑0.1) | 1 | 19 | 5.3% |
+| fear in other languages | 3.6 (↓2.5) | 1 | 19 | 5.3% |
+| words for white in other languages | 6.3 (↓1.1) | 1 | 15 | 6.7% |
+| words in different languages | 8.3 (↓3.6) | 1 | 15 | 6.7% |
 
 ## Moved up
 
 | Query | Position | Impressions |
 | --- | --- | --- |
-| persian alphabet | 26.8 → 22.0 | 31 |
-| discord language exchange | 10.3 → 8.3 | 20 |
-| earth in different languages | 3.5 → 2.0 | 99 |
-| guess the language | 11.1 → 9.6 | 41 |
-| best language learning apps free | 20.0 → 18.8 | 23 |
-| earth in other languages | 4.1 → 2.9 | 55 |
-| free language learning apps without subscription | 9.7 → 8.5 | 42 |
+| language learning apps | 34.5 → 27.3 | 45 |
+| persian alphabet | 22.5 → 18.1 | 33 |
+| language exchange apps | 12.9 → 10.5 | 61 |
+| free language learning apps | 9.1 → 7.9 | 188 |
 
 ## Moved down
 
 | Query | Position | Impressions |
 | --- | --- | --- |
-| language exchange | 3.5 → 11.5 | 1,607 |
-| learn language apps free | 12.3 → 18.6 | 45 |
-| language exchange apps | 9.4 → 13.1 | 63 |
-| langx | 4.4 → 6.2 | 409 |
-| which providers offer practical language conversation? | 3.6 → 5.4 | 22 |
-| 10,000 most common chinese words | 2.0 → 3.7 | 87 |
-| best language exchange apps | 11.0 → 12.6 | 78 |
-| green in different languages | 6.5 → 8.0 | 27 |
-| fish in other languages | 4.2 → 5.6 | 24 |
-| free language learning apps | 8.0 → 9.3 | 91 |
-| hello talk app is safe or not | 5.8 → 7.1 | 42 |
-| language exchange app | 8.3 → 9.5 | 214 |
+| preply alternatives | 1.4 → 12.5 | 33 |
+| language exchange | 9.4 → 12.8 | 7,368 |
+| language exchange meaning | 5.7 → 8.1 | 34 |
+| truth in different languages | 3.9 → 6.3 | 24 |
+| free language apps | 9.2 → 11.5 | 34 |
+| angel in different languages | 4.4 → 6.7 | 78 |
+| language exchange app | 9.0 → 11.2 | 81 |
+| bread in different languages | 4.1 → 6.3 | 29 |
+| earth in different languages | 2.1 → 4.2 | 76 |
+| idiot in different languages | 4.3 → 5.9 | 36 |
+| best free language learning apps | 19.8 → 21.4 | 61 |
+| sun in other languages | 1.8 → 3.4 | 81 |
+| bye in different languages | 7.3 → 8.7 | 27 |
+| earth in other languages | 3.3 → 4.6 | 64 |
+| langx speaking ログイン | 5.3 → 6.5 | 45 |
 
 ## Close to page one
 
 | Query | Position | Impressions | Clicks |
 | --- | --- | --- | --- |
-| armenian alphabet | 8.5 | 3,803 | 3 |
-| language exchange | 11.5 | 1,607 | 0 |
-| language exchange app | 9.5 | 214 | 0 |
-| town in spanish duolingo | 10.0 | 114 | 0 |
-| free language learning apps | 9.3 | 91 | 0 |
-| best language exchange apps | 12.6 | 78 | 0 |
-| best free language learning apps | 19.9 | 75 | 0 |
-| language exchange discord | 8.1 | 68 | 2 |
-| goodbye in different languages | 9.3 | 64 | 0 |
-| language exchange apps | 13.1 | 63 | 0 |
-| sun in spanish | 8.5 | 55 | 0 |
-| need translation | 11.0 | 50 | 0 |
-| armenian script | 9.2 | 45 | 1 |
-| icelandic words | 9.5 | 45 | 1 |
-| learn language apps free | 18.6 | 45 | 0 |
-| concern in afrikaans | 10.0 | 44 | 0 |
-| free language learning apps without subscription | 8.5 | 42 | 0 |
-| guess the language | 9.6 | 41 | 0 |
-| armenia alphabet | 8.5 | 37 | 0 |
-| blue in different languages | 8.7 | 36 | 0 |
+| language exchange | 12.8 | 7,368 | 0 |
+| armenian alphabet | 8.8 | 3,092 | 1 |
+| town in spanish duolingo | 9.9 | 124 | 0 |
+| armenian letters | 8.5 | 114 | 0 |
+| malayalam alphabet | 8.2 | 88 | 0 |
+| language exchange app | 11.2 | 81 | 0 |
+| sun in spanish | 8.9 | 78 | 0 |
+| learn language apps free | 17.0 | 75 | 0 |
+| world language | 9.1 | 71 | 0 |
+| language exchange apps | 10.5 | 61 | 0 |
+| armenian script | 10.2 | 60 | 1 |
+| greek alphabet | 18.8 | 59 | 0 |
+| see translation | 9.6 | 55 | 0 |
+| best language exchange apps | 13.2 | 52 | 0 |
+| goodbye in different languages | 9.7 | 52 | 0 |
+| armenia alphabet | 8.7 | 41 | 0 |
+| inside in spanish duolingo | 9.4 | 36 | 0 |
+| free language apps | 11.5 | 34 | 0 |
+| language exchange meaning | 8.1 | 34 | 0 |
+| persian alphabet | 18.1 | 33 | 0 |
 
 ## New this week
 
 | Query | Position | Impressions |
 | --- | --- | --- |
-| need translation | 11.0 | 50 |
-| langx サイン イン | 6.6 | 37 |
-| world in different languages | 4.4 | 27 |
-| ラング エックス サイン イン | 4.6 | 23 |
+| languox.com | 5.6 | 131 |
+| greek letters | 2.3 | 120 |
+| malayalam alphabet | 8.2 | 88 |
+| greek alphabet | 18.8 | 59 |
+| malayalam letters | 7.6 | 51 |
+| cheap language app near seattle | 28.9 | 39 |
+| languox | 4.4 | 33 |
+| spring in other languages | 6.1 | 28 |
+| malayalam alphabets | 11.3 | 23 |
+| spaced repetition language learning recommended daily review time 15 to 30 minutes (site:insidehighered.com or site:edsurge.com or site:chronicle.com or site:learningscientists.org) | 4.3 | 20 |
 
 ## Top pages
 
 | Page | Position | Clicks | Impressions | CTR |
 | --- | --- | --- | --- | --- |
-| / | 5.4 (↓0.3) | 155 | 1,377 | 11.3% |
-| /best-language-exchange-apps | 6.3 (↓0.5) | 119 | 3,955 | 3.0% |
-| /free-language-learning-apps | 9.3 (↓1.3) | 29 | 2,834 | 1.0% |
-| https://app.langx.io/ | 5.5 (↑0.4) | 22 | 828 | 2.7% |
-| /language-exchange-conversation-topics | 6.0 (↓0.3) | 22 | 710 | 3.1% |
-| /open-source-alternative-to-duolingo | 5.8 (↓0.1) | 18 | 362 | 5.0% |
-| /best-apps-to-practice-spanish-with-native-speakers | 6.2 (↓0.8) | 14 | 1,044 | 1.3% |
-| /tools/say/earth | 4.3 (=) | 14 | 638 | 2.2% |
-| /tools/say/sun | 5.0 (=) | 13 | 1,308 | 1.0% |
-| /tools/most-common-words/chinese | 8.3 (↓0.2) | 10 | 336 | 3.0% |
-| /best-apps-to-practice-japanese-with-native-speakers | 6.9 (↓1.0) | 9 | 526 | 1.7% |
-| /tools/similar/persian-and-urdu | 6.0 (↓0.2) | 9 | 343 | 2.6% |
-| /free-language-exchange-apps | 6.9 (↓4.1) | 9 | 324 | 2.8% |
-| /tools/alphabet/armenian | 8.5 (↓0.1) | 8 | 5,285 | 0.2% |
-| /is-hellotalk-safe | 6.0 (↓0.3) | 8 | 1,725 | 0.5% |
-| /best-apps-to-practice-german-with-native-speakers | 8.5 (↓1.5) | 8 | 332 | 2.4% |
-| /tools/most-common-words | 7.9 (↓0.2) | 8 | 221 | 3.6% |
-| /Through-learning-languages-understanding-more-about-the-worlds-cultures | 6.3 (↑3.0) | 8 | 200 | 4.0% |
-| /is-hellotalk-free | 5.7 (↑0.2) | 7 | 1,822 | 0.4% |
-| /tools/say/red | 5.0 (↑0.3) | 7 | 588 | 1.2% |
-| /best-pen-pal-apps-for-language-learning | 6.6 (↓0.5) | 7 | 347 | 2.0% |
-| /tools/say/nature | 5.1 (↑0.9) | 7 | 310 | 2.3% |
-| /tools/most-common-words/french | 8.6 (↑2.1) | 7 | 169 | 4.1% |
-| /language-exchange-discord-servers | 10.4 (↓0.2) | 6 | 589 | 1.0% |
-| /best-apps-to-practice-chinese-with-native-speakers | 5.9 (=) | 6 | 367 | 1.6% |
+| / | 4.6 (↑1.0) | 127 | 1,320 | 9.6% |
+| /best-language-exchange-apps | 7.8 (↓1.7) | 45 | 2,235 | 2.0% |
+| /tools/most-common-words/english | 13.8 | 30 | 624 | 4.8% |
+| /language-exchange-conversation-topics | 5.9 (↑0.3) | 19 | 566 | 3.4% |
+| https://app.langx.io/ | 4.9 (↑0.7) | 18 | 591 | 3.0% |
+| /tools/say/earth | 5.8 (↓1.6) | 15 | 754 | 2.0% |
+| /tools/most-common-words/french | 10.5 (↓0.7) | 13 | 171 | 7.6% |
+| /free-language-learning-apps | 11.0 (↓1.8) | 12 | 2,193 | 0.5% |
+| /tools/most-common-words/chinese | 6.5 (↑2.0) | 11 | 266 | 4.1% |
+| /tools/say/sun | 5.4 (↓0.5) | 10 | 1,166 | 0.9% |
+| /is-hellotalk-free | 5.8 (↓0.1) | 9 | 1,375 | 0.7% |
+| /tools/say/white | 7.2 (↓1.1) | 8 | 746 | 1.1% |
+| /is-hellotalk-safe | 6.5 (↓0.4) | 7 | 1,328 | 0.5% |
+| /open-source-alternative-to-duolingo | 6.5 (↓0.8) | 7 | 237 | 3.0% |
+| /is-tandem-safe | 5.8 (↓0.1) | 6 | 770 | 0.8% |
+| /best-apps-to-practice-spanish-with-native-speakers | 7.5 (↓1.5) | 6 | 621 | 1.0% |
+| /best-apps-to-practice-japanese-with-native-speakers | 6.6 (=) | 6 | 318 | 1.9% |
+| /tools/most-common-words/macedonian | 6.3 (↑2.0) | 6 | 232 | 2.6% |
+| /best-apps-to-practice-german-with-native-speakers | 8.4 (↓0.7) | 6 | 184 | 3.3% |
+| /tools/alphabet/armenian | 8.7 (↓0.2) | 5 | 4,518 | 0.1% |
+| /tools/say/red | 5.5 (↓0.3) | 5 | 568 | 0.9% |
+| /best-apps-to-practice-chinese-with-native-speakers | 6.6 (↓0.6) | 5 | 320 | 1.6% |
+| /tools/most-common-words | 5.3 (↑2.8) | 5 | 242 | 2.1% |
+| /tools/say | 7.9 (↓1.2) | 5 | 211 | 2.4% |
+| /beautiful-words-in-different-languages | 6.4 (↑2.0) | 5 | 170 | 2.9% |
 
